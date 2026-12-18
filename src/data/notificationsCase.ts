@@ -154,7 +154,7 @@ export const notificationsCase = {
     },
     {
       title: "16% fewer calls to the call center",
-      paragraphs: ["Led the end-to-end design of a new outage alert workflow through user interviews, AI-assisted prototyping, and usability testing. After launch, call center workload fell by 16% over two months."]
+      paragraphs: ["The ability to quickly notify residents about an emergency reduced call center workload by 16% and decreased tenant call-outs by 15% within 2 months. Administrators can send a single publication using the new survey interface, and residents immediately receive a push notification."]
     },
     {
       title: "3 hours of work saved monthly",
