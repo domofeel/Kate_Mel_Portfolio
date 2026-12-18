@@ -153,8 +153,8 @@ export const notificationsCase = {
       paragraphs: ["The ability to send notifications to residents grouped by entrances or water risers allows administrators to instantly inform them about power or water outages through the mobile app. Residents are immediately informed about the situation and know when the issue will be resolved, which makes them feel more at ease. The property management company, in turn, earns greater trust."]
     },
     {
-      title: "8% fewer calls to the call center",
-      paragraphs: ["The ability to quickly notify residents about an emergency reduced call center workload by 8% and decreased tenant call-outs by 15% within 8 months. Administrators can send a single publication using the new survey interface, and residents immediately receive a push notification."]
+      title: "16% fewer calls to the call center",
+      paragraphs: ["Led the end-to-end design of a new outage alert workflow through user interviews, AI-assisted prototyping, and usability testing. After launch, call center workload fell by 16% over two months."]
     },
     {
       title: "3 hours of work saved monthly",
